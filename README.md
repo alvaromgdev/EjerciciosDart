@@ -94,6 +94,7 @@ EjerciciosDart/
 | **Creación e importación de librerías** | 12 |
 | **Colecciones (`List` y `Map`)** | 13, 14 |
 | **Manejo de URI** | 15 |
+| **Creación de proyectos en Dart** | 16-19 |
 | **Fechas y horas (`DateTime` e `intl`)** | 16 |
 | **Pruebas unitarias con `test`, `test()` y `expect()`** | 17–19 |
 | **Agrupación de pruebas con `group()`** | 18, 19 |
